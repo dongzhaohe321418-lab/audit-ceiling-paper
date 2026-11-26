@@ -1,14 +1,15 @@
-# ICML 2027 submission package (prepared 2026-11-15; re-check after ICML's late-November process announcement)
+# ICML 2027 submission package (prepared 2026-11-15; re-checked against icml.cc 2026-11-26)
 
-Deadlines (AoE): abstract registration **2027-01-14**, full paper **2027-01-22**. OpenReview account and profile
-needed by 2027-01-08 (an institutional e-mail activates immediately). Submission is done by the author; nothing here
+Deadlines (AoE): abstract registration **2027-01-14**, full paper **2027-01-22**. Every author needs an OpenReview profile
+by **2026-12-31** (ICML's suggested deadline, updated in the call; a profile without an institutional e-mail can take
+up to two weeks to activate, and the author list is frozen at the abstract deadline). Submission is done by the author; nothing here
 is submitted automatically.
 
 ## Files
 | Item | File | Notes |
 |---|---|---|
 | Paper (anonymous) | `tex/paper_v3_submission.pdf` | 8-page main text, references, Impact Statement, AI Disclosure Statement, appendices in one PDF (about 0.4 MB; limit 50 MB). Rebuild: `cd tex && tectonic paper_v3_submission.tex`. |
-| Supplementary (anonymous) | `../supplementary/supplementary_anon.zip` | Code, preregistrations and records (about 37 MB). Check the author instructions for the supplementary size limit and whether a zip is accepted. |
+| Supplementary (anonymous) | `../supplementary/supplementary_anon.zip` | Code, preregistrations and records (about 38 MB). Zip is accepted; author names **and licenses** must be removed (licence field and the vendored third-party file removed 2026-11-26). |
 | Camera-ready / arXiv (named) | `tex/paper_v3.pdf` | Not for review. |
 
 ## OpenReview form
@@ -49,7 +50,7 @@ possible secondary).
 
 **Reciprocal reviewer**: designate one of the two authors as the submission's reciprocal reviewer (each author may be
 designated for at most six submissions); if neither is eligible, this uses each author's one allowed submission
-without an eligible reviewer. Check eligibility in the Submission Quotas and Reciprocal Reviewing guide.
+without an eligible reviewer; an author who is not eligible may appear on at most two submissions in all. Check eligibility in the Submission Quotas and Reciprocal Reviewing guide.
 
 **LLM policy / AI disclosure**: the paper includes the required AI Disclosure Statement (Claude as research agent,
 GPT as reviewer and editor, separate Claude instances as cold reviewers). If the form asks again, use that text.
@@ -57,11 +58,15 @@ GPT as reviewer and editor, separate Claude instances as cold reviewers). If the
 **Conflicts**: enter institutional and recent co-author conflicts in the OpenReview profile.
 
 ## Checks before uploading
-- [ ] Re-read ICML's late-November announcement (after 2026-11-25) and the author instructions for any process change.
+- [ ] ICML's announced submission-process update: not posted as of 2026-11-26 (call and author instructions re-read
+      that day); re-check again in early December.
+- [ ] OpenReview profiles for both authors by 2026-12-31; profile affiliations must match the paper at camera-ready
+      (first author: Independent researcher; co-author: University of Wisconsin–Madison).
+- [x] AI Disclosure Statement placed before the References, next to the Impact Statement (2027 author instructions).
 - [ ] `tex/paper_v3_submission.pdf`: main text ends on page 8; no author names, affiliations or repository links
       (checked automatically in every build here); fonts embedded, no Type-3.
-- [ ] Supplementary zip: no names or home paths (checked); size within the limit.
-- [x] Human admissibility check (H1): done by a co-author 2026-11-15; in Section 4, the Limitations and the appendix.
+- [x] Supplementary zip: no names, home paths or licence fields (re-checked 2026-11-26); 38 MB, single zip.
+- [x] Human admissibility check (HC): done by a co-author 2026-11-15 (one rater; no second rater available); in Section 4, the Limitations and the appendix.
 - [x] Subtitle: keep "Separating Convention Agreement from Defect Detection" (co-author's choice).
 - [ ] AI Disclosure Statement: the co-author answered "can't judge"; the first author signs it off.
 - [x] Author list: Zhaohe Dong (Independent researcher; corresponding) and Yuhao Chen (University of Wisconsin–Madison,

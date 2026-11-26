@@ -61,3 +61,13 @@ Benchmarks (or General ML).
 - AI Disclosure Statement required (present). Reciprocal reviewer: the sole author must be an eligible reciprocal
   reviewer, or this is the author's one allowed submission without one.
 - Re-check the CFP/author instructions after 2026-11-25 for the announced process changes.
+
+## Check 2026-11-26 (call and author instructions re-read)
+- The announced submission-process update ("by late November") is still not posted. Re-check in early December.
+- Changes since 2026-11-15: suggested OpenReview account deadline moved to **2026-12-31** (co-authors must have
+  profiles by then); an author who does not meet the reciprocal-reviewer criteria may appear on at most two
+  submissions (2026-11-17); position papers now enter as a contribution type (2026-11-20); authors with several
+  submissions submit a self-ranking.
+- Author instructions: the AI Disclosure Statement goes before the References (ours does); supplementary code must
+  have author names and licenses removed (done: licence field and vendored third-party file removed); works made
+  public less than two months before the full-paper deadline count as concurrent.
