@@ -71,3 +71,8 @@ Benchmarks (or General ML).
 - Author instructions: the AI Disclosure Statement goes before the References (ours does); supplementary code must
   have author names and licenses removed (done: licence field and vendored third-party file removed); works made
   public less than two months before the full-paper deadline count as concurrent.
+
+## Check 2026-12-03
+The call now says the submission-process update will be announced **by 2026-12-15** (previously "by late
+November"); nothing else changed (no new changelog entries; dates, page limit and OpenReview deadline 2026-12-31 as
+before). Next check: 2026-12-16.

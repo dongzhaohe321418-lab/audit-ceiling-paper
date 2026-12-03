@@ -58,8 +58,8 @@ GPT as reviewer and editor, separate Claude instances as cold reviewers). If the
 **Conflicts**: enter institutional and recent co-author conflicts in the OpenReview profile.
 
 ## Checks before uploading
-- [ ] ICML's announced submission-process update: not posted as of 2026-11-26 (call and author instructions re-read
-      that day); re-check again in early December.
+- [ ] ICML's announced submission-process update: not posted as of 2026-12-03; ICML now promises it by 2026-12-15.
+      Re-check on 2026-12-16.
 - [ ] OpenReview profiles for both authors by 2026-12-31; profile affiliations must match the paper at camera-ready
       (first author: Independent researcher; co-author: University of Wisconsin–Madison).
 - [x] AI Disclosure Statement placed before the References, next to the Impact Statement (2027 author instructions).
